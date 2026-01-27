@@ -1,3 +1,0 @@
-[submodule "vendor/machine-learning-zoomcamp"]
-	path = vendor/machine-learning-zoomcamp
-	url = https://github.com/DataTalksClub/machine-learning-zoomcamp.git
